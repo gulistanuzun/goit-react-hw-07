@@ -1,0 +1,24 @@
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .item {
+    width: calc((100% - 16px) / 2);
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .item {
+    width: calc((100% - 32px) / 3);
+  }
+}
